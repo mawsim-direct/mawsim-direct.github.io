@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mawsim-direct.github.io/sitemap.xml
